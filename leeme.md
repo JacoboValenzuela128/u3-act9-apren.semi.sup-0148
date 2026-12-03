@@ -32,3 +32,6 @@ Tras finalizar las iteraciones de auto-entrenamiento, el modelo propagó las eti
 ### 6. Visualización Comparativa (Gráficas)
 En la siguiente captura se observa la comparativa completa: a la izquierda los datos iniciales con el 90% sin etiquetar (gris) y a la derecha el resultado final tras propagar las etiquetas (legítimas en azul y fraudes detectados en rojo):
 ![Resultados Aprendizaje Semisupervisado](datos/resultado_semisupervisado.png)
+
+### 7. Estructura del proyecto 
+![alt text](image.png)
